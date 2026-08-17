@@ -1,0 +1,11 @@
+--- app.js
++++ app.js
+@@ -4283,6 +4283,16 @@
+     const exportOptionB = document.getElementById('export-option-b');
+     const backToStep1Btn = document.getElementById('back-to-step-1');
+
+-    const filterDentistaSelect = document.getElementById('filter-dentista-select'); // Ensure it is locally accessible or reuse global
+-
+     const customExportStartDate = document.getElementById('custom-export-start-date');
+     const customExportEndDate = document.getElementById('custom-export-end-date');
+     const searchCustomExportBtn = document.getElementById('search-custom-export-btn');
