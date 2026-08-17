@@ -1,0 +1,12 @@
+127.0.0.1 - - [17/Aug/2026 19:00:56] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:00:56] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:00:56] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:00:56] "GET /login-foto.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:00:56] "GET /logo.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:00:58] "GET /translations.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:01:17] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:01:17] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:01:17] "GET /logo.png HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:01:17] "GET /login-foto.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:01:17] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 19:01:18] "GET /translations.js HTTP/1.1" 200 -
